@@ -1,3 +1,53 @@
-baseURL = 'https://example.org/'
-languageCode = 'en-us'
-title = 'My New Hugo Site'
+baseURL = 'http://localhost:1313/'
+title = 'Mergado Knowledge Base'
+theme = 'hugo-book'
+
+# Force language in URL
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = true
+
+# Enable robots.txt (top-level, not under params)
+enableRobotsTXT = true
+
+# Language configuration
+[languages]
+  [languages.cs]
+    languageName = 'Čeština'
+    languageCode = 'cs'
+    weight = 1
+    title = 'Mergado Nápověda'
+
+  [languages.en]
+    languageName = 'English'
+    languageCode = 'en'
+    weight = 2
+    title = 'Mergado Knowledge Base'
+
+  [languages.de]
+    languageName = 'Deutsch'
+    languageCode = 'de'
+    weight = 3
+    title = 'Mergado Wissensdatenbank'
+
+  [languages.hu]
+    languageName = 'Magyar'
+    languageCode = 'hu'
+    weight = 4
+    title = 'Mergado Tudásbázis'
+
+# Minimal Hugo Book theme parameters
+[params]
+  BookTheme = 'light'
+  BookToC = true
+  BookSearch = true
+  BookBreadcrumbs = true
+  BookPortableLinks = true
+
+# Standard markdown configuration
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4

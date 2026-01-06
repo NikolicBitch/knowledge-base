@@ -20,4 +20,4 @@ hugo_stats.json
 *.log
 
 # Dependencies (if using Hugo Modules)
-go.sum
+go.sum.hugo_build.lock
